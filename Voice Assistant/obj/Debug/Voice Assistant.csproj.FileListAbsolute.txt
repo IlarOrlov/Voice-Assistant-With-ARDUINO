@@ -1,0 +1,10 @@
+E:\My Works\programming\C#\my_programms\ARDUINO\Voice Assistant\bin\Debug\Voice Assistant.exe.config
+E:\My Works\programming\C#\my_programms\ARDUINO\Voice Assistant\bin\Debug\Voice Assistant.exe
+E:\My Works\programming\C#\my_programms\ARDUINO\Voice Assistant\bin\Debug\Voice Assistant.pdb
+E:\My Works\programming\C#\my_programms\ARDUINO\Voice Assistant\obj\Debug\Voice Assistant.csproj.AssemblyReference.cache
+E:\My Works\programming\C#\my_programms\ARDUINO\Voice Assistant\obj\Debug\Voice_Assistant.Form1.resources
+E:\My Works\programming\C#\my_programms\ARDUINO\Voice Assistant\obj\Debug\Voice_Assistant.Properties.Resources.resources
+E:\My Works\programming\C#\my_programms\ARDUINO\Voice Assistant\obj\Debug\Voice Assistant.csproj.GenerateResource.cache
+E:\My Works\programming\C#\my_programms\ARDUINO\Voice Assistant\obj\Debug\Voice Assistant.csproj.CoreCompileInputs.cache
+E:\My Works\programming\C#\my_programms\ARDUINO\Voice Assistant\obj\Debug\Voice Assistant.exe
+E:\My Works\programming\C#\my_programms\ARDUINO\Voice Assistant\obj\Debug\Voice Assistant.pdb
